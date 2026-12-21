@@ -21,7 +21,7 @@
     "description": "Explore my collection of projects and portfolios.",
     "btn_label": "Click Here",
     "icon_type": "custom",
-    "icon": "icons/7.webp",
+    "icon": "icons/7.png",
     "is_active": true,
     "sort_order": 1
   },
