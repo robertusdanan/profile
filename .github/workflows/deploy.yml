@@ -1,7 +1,7 @@
 name: Deploy to GitHub Pages
 
 # Tanpa secret & tanpa database: situs murni file statis di repo ini.
-# Setiap commit ke main (termasuk dari Admin Panel) otomatis ter-deploy.
+# Setiap commit ke main otomatis ter-deploy.
 on:
   push:
     branches: [main]
@@ -28,7 +28,7 @@ jobs:
       - name: Siapkan file situs
         run: |
           mkdir _site
-          cp index.html admin.html favicon.ico og.jpg _site/
+          cp index.html favicon.ico og.jpg _site/
           cp -r data assets _site/
           touch _site/.nojekyll
 
